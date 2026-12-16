@@ -1,5 +1,9 @@
 # 🧟 CODE APOCALYPSE — Survivor Registration Form
 
+<p align="center">
+  <img src="static/preview.png" width="100%">
+</p>
+
 A zombie-themed **Streamlit web application** developed for the CODE APOCALYPSE coding event. The application provides a simple and interactive registration system for individual and duo participants.
 
 ## ✨ Features
