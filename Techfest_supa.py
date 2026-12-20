@@ -133,7 +133,7 @@ with st.form(key="registration_details"):
 
     st.header("Your Strategic levelsssss")
     language = st.selectbox("Select your preferred coding language:", options=["Python", "C", "Java"])
-    level = st.select_slider("Choose your coding difficulty level:", options=["Beginner", "Intermediate", "Advance"])
+    #level = st.select_slider("Choose your coding difficulty level:", options=["Beginner", "Intermediate", "Advance"])
 
     st.header("Togglers & Checkboxes")
     presence = st.checkbox("Have you read and understood the event rules and guidelines?*")
@@ -157,7 +157,7 @@ with st.form(key="registration_details"):
             teammate_domain = clean(teammate_domain)
 
         # ---- 2. Validate ----
-        if not all([name, email, contact, college, domain, language, level]):
+        if not all([name, email, contact, college, domain, language]):
             st.warning("Please fill all the fields above!!!!!")
             st.stop()
 
@@ -221,7 +221,7 @@ with st.form(key="registration_details"):
                         "teammate_domain": teammate_domain,
                         "teammate_year": teammate_year,
                         "coding_language": language,
-                        "difficulty_level": level,
+                        #"difficulty_level": level,
                     }
                     result = save_registration(record)
 
