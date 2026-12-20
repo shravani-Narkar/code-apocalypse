@@ -87,7 +87,6 @@ Table: `registrations`
 | `name`, `email`, `contact`, `college`, `domain`, `year` | Participant details (`email` is `UNIQUE`, `NOT NULL`) |
 | `teammate_*` | Partner details, `NULL` for Individual (`teammate_email` is `UNIQUE`) |
 | `coding_language` | Python, C or Java |
-| `difficulty_level` | Beginner, Intermediate or Advance |
 
 Row Level Security is enabled with no public policies, so only the server-side `service_role` key can read or write data.
 
