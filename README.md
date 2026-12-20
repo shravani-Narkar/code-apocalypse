@@ -2,6 +2,10 @@
 
 A Streamlit registration portal for **Code Apocalypse**, a coding battle event where teams solve programming challenges level by level. Registrations are stored in **Supabase (PostgreSQL)**, so simultaneous submissions never overwrite each other.
 
+<p align="center">
+  <img src="static/preview.png" width="100%">
+</p>
+
 ## ✨ Features
 
 - Individual or Duo registration, with partner details shown only for Duo
