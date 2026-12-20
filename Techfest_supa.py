@@ -245,6 +245,6 @@ with st.form(key="registration_details"):
             st.warning("Your registration is already received!")
 
         st.snow()
-        st.image(os.path.join("static", "welcome_card.jpeg"))
+        st.image(os.path.join("static", "welcome_card_v2.png"))
         st.title("Survival code defeat begins....")
         st.success("Registration completed successfully!!!!!")
