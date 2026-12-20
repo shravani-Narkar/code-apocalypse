@@ -81,6 +81,8 @@ img {
 st.image(os.path.join("static", "Code Apocalypse_ Survivor Registration.png"))
 
 with st.container(border=True):
+    
+    st.image(os.path.join("static", "all_logos.png"))
     st.title("Welcome to CODE APOCALYPSE, where only the smartest survive!")
     st.write("""
         Get ready for a thrilling coding battle where teams must solve challenging programming problems at every level to advance.
